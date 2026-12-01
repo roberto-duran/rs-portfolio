@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "echo 'redirect only: nothing to install'",
+  "buildCommand": "echo 'redirect only: nothing to build'",
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://robertoduran.dev/:path*",
+      "statusCode": 301
+    }
+  ]
+}
